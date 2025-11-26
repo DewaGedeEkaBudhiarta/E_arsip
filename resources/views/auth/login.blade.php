@@ -11,7 +11,7 @@
   }
 </style>
 
-{{-- session for sucsses or error  --}}
+{{-- session for sucsses or error  --}} //cobagit
 <div class="container mx-auto p-4">
   @if(session('success'))
       <div class="bg-green-500 text-white p-4 rounded mb-4">
